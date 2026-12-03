@@ -1,0 +1,15 @@
+The lowest measured baseline test perplexity was **109.94** for **GRU_word2vec**. This describes this small run only.
+
+Attention changed test perplexity from **109.94** to **84.29** (-25.65). The attention model has 512,000 additional trainable parameters.
+
+For **en**, joint-vocabulary control perplexity was **122.75** and bilingual perplexity was **132.84**. Training data, embeddings and update counts differ, so this does not isolate cross-language transfer.
+
+For **fr**, joint-vocabulary control perplexity was **91.59** and bilingual perplexity was **78.62**. Training data, embeddings and update counts differ, so this does not isolate cross-language transfer.
+
+For **LSTM**, one-hot test perplexity was **162.54** versus **124.42** for Word2Vec; LM training took **52.3s** versus **31.0s**, excluding Word2Vec training.
+
+For **GRU**, one-hot test perplexity was **126.87** versus **109.94** for Word2Vec; LM training took **45.5s** versus **26.5s**, excluding Word2Vec training.
+
+With **onehot**, LSTM perplexity was **162.54** and GRU perplexity was **126.87**. Their trainable parameter counts were **2,630,560** and **2,101,920**. GRU has fewer gates, but the measured quality depends on this data and training budget.
+
+With **word2vec**, LSTM perplexity was **124.42** and GRU perplexity was **109.94**. Their trainable parameter counts were **633,760** and **604,320**. GRU has fewer gates, but the measured quality depends on this data and training budget.

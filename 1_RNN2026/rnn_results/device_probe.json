@@ -1,0 +1,12 @@
+{
+  "mps_available": true,
+  "torch": "2.9.1",
+  "cpu": {
+    "status": "forward/backward passed",
+    "seconds": 0.0794064580113627
+  },
+  "mps": {
+    "status": "forward/backward passed",
+    "seconds": 3.2059947089874186
+  }
+}
