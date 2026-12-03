@@ -1,0 +1,27 @@
+# Python 3.12, CPU (no NVIDIA GPU)
+# Install: see README
+
+# --- common ---
+numpy==2.3.4
+pandas==2.3.3
+matplotlib==3.10.7
+scikit-learn==1.7.2
+ipykernel==6.31.0
+ipywidgets==8.1.7
+torch==2.9.1
+
+# --- 3_Bert2026 (versions of the class notebook BERT_Rotten_Tomatoes.ipynb, + peft for LoRA) ---
+transformers==4.57.1
+datasets==4.3.0
+accelerate==1.11.0
+peft==0.17.1
+
+# --- 1_RNN2026 (class notebook RNN_stock_prediction.ipynb, gensim from word_embeddings.ipynb for Word2Vec) ---
+yfinance==0.2.66
+mplfinance==0.12.10b0
+six==1.17.0
+gensim==4.4.0
+
+# --- 2_Img_Caption2026 (ResNet-50 encoder, BLEU score) ---
+torchvision==0.24.1
+nltk==3.9.2
