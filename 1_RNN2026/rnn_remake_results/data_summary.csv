@@ -1,0 +1,7 @@
+language,split,articles,tokens
+en,train,495,193462
+en,validation,44,13858
+en,test,61,24424
+fr,train,482,164237
+fr,validation,54,20482
+fr,test,64,22244

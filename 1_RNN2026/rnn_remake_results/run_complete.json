@@ -1,0 +1,29 @@
+{
+  "mode": "full",
+  "models": [
+    "LSTM_onehot",
+    "LSTM_word2vec",
+    "GRU_onehot",
+    "GRU_word2vec",
+    "GRU_word2vec_attention",
+    "en_control",
+    "fr_control",
+    "bilingual"
+  ],
+  "evaluation_rows": 9,
+  "dataset_revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+  "loaded_from_cache": true,
+  "attention_base": "GRU_word2vec",
+  "attention_model": "GRU_word2vec_attention",
+  "best_epochs": {
+    "LSTM_onehot": 5,
+    "LSTM_word2vec": 5,
+    "GRU_onehot": 5,
+    "GRU_word2vec": 5,
+    "GRU_word2vec_attention": 5,
+    "en_control": 5,
+    "fr_control": 5,
+    "bilingual": 5
+  },
+  "all_gradients_checked": true
+}

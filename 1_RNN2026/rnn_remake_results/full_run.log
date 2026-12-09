@@ -1,0 +1,165 @@
+Python: 3.12.14
+[Completed cell 9]
+Matplotlib is building the font cache; this may take a moment.
+Mode: full | PyTorch: 2.9.1
+Device: cpu
+[Completed cell 11]
+["l'état", 'de', "l'europe", ',', 'en', '2023', ':', 'très', 'différent', '!']
+[Completed cell 14]
+Matches original article manifest: True
+Dataset revision: b04c8d1ceb2f5cd4588862100d08de323dccfbaa | Cached: True
+[Completed cell 16]
+palai park ( ப ா ல ை ப ூ ங ் க ா ) is one among the two genetic heritage gardens in tamil nadu ( palai park at achadiparambu , ramanadhapuram and kurinji park at yercaud , salem )
+
+ic 1652 est une galaxie lenticulaire située dans la constellation des poissons . sa vitesse par rapport au fond diffus cosmologique est de ( 4883 ± 36 ) km / s , ce qui correspond à une distance de hubble
+[Completed cell 17]
+English vocabulary size: 4000
+Joint vocabulary size: 6000
+First words: ['<pad>', '<unk>', '<bos>', '<eos>', '<en>', '<fr>', 'the', ',', '.', 'of', 'in', 'and', 'a', 'to', '-', 'was', '(', ')', '"', 'on', 'as', 'for', 'is', 'with', 'he']
+[Completed cell 20]
+train     : 193957 predicted tokens, unknown rate = 0.149
+validation: 13902 predicted tokens, unknown rate = 0.196
+test      : 24485 predicted tokens, unknown rate = 0.189
+[Completed cell 22]
+[Completed cell 23]
+  Word2Vec epoch 1: loss = 2.684
+  Word2Vec epoch 2: loss = 2.340
+  Word2Vec epoch 3: loss = 2.151
+  Word2Vec epoch 4: loss = 1.981
+  Word2Vec epoch 5: loss = 1.859
+Table shape: (4000, 100)
+[Completed cell 26]
+war      -> ['quiet', 'admired', 'spent', 'animated', 'friends', 'nigeria']
+music    -> ['ideas', 'sex', 'directed', 'album', 'tribute', 'features']
+january  -> ['july', 'february', 'september', 'april', '1924', '22']
+france   -> ['itself', 'haven', 'romania', 'passing', 'licensed', 'newspapers']
+city     -> ['sites', 'investment', 'ross', 'usa', 'defeat', 'capital']
+he       -> ['cash', '1885', 'she', 'tsang', 'initially', 'colonel']
+[Completed cell 28]
+[Completed cell 33]
+PASS: LSTM onehot attention= False
+PASS: LSTM word2vec attention= False
+PASS: LSTM word2vec attention= True
+PASS: GRU onehot attention= False
+PASS: GRU word2vec attention= False
+PASS: GRU word2vec attention= True
+[Completed cell 35]
+[Completed cell 38]
+[Completed cell 39]
+LSTM_onehot epoch 1: train loss = 6.192, val loss = 5.533
+LSTM_onehot epoch 2: train loss = 5.802, val loss = 5.424
+LSTM_onehot epoch 3: train loss = 5.695, val loss = 5.310
+LSTM_onehot epoch 4: train loss = 5.571, val loss = 5.190
+LSTM_onehot epoch 5: train loss = 5.448, val loss = 5.087
+LSTM_word2vec epoch 1: train loss = 6.051, val loss = 5.394
+LSTM_word2vec epoch 2: train loss = 5.594, val loss = 5.178
+LSTM_word2vec epoch 3: train loss = 5.405, val loss = 5.047
+LSTM_word2vec epoch 4: train loss = 5.257, val loss = 4.941
+LSTM_word2vec epoch 5: train loss = 5.134, val loss = 4.852
+GRU_onehot epoch 1: train loss = 6.155, val loss = 5.497
+GRU_onehot epoch 2: train loss = 5.722, val loss = 5.282
+GRU_onehot epoch 3: train loss = 5.511, val loss = 5.107
+GRU_onehot epoch 4: train loss = 5.326, val loss = 4.973
+GRU_onehot epoch 5: train loss = 5.170, val loss = 4.857
+GRU_word2vec epoch 1: train loss = 6.009, val loss = 5.356
+GRU_word2vec epoch 2: train loss = 5.529, val loss = 5.093
+GRU_word2vec epoch 3: train loss = 5.292, val loss = 4.936
+GRU_word2vec epoch 4: train loss = 5.120, val loss = 4.824
+GRU_word2vec epoch 5: train loss = 4.975, val loss = 4.724
+[Completed cell 42]
+Best Word2Vec baseline on validation: GRU_word2vec
+GRU_word2vec_attention epoch 1: train loss = 5.895, val loss = 5.124
+GRU_word2vec_attention epoch 2: train loss = 5.183, val loss = 4.784
+GRU_word2vec_attention epoch 3: train loss = 4.849, val loss = 4.614
+GRU_word2vec_attention epoch 4: train loss = 4.627, val loss = 4.519
+GRU_word2vec_attention epoch 5: train loss = 4.458, val loss = 4.453
+[Completed cell 44]
+  Word2Vec epoch 1: loss = 2.661
+  Word2Vec epoch 2: loss = 2.212
+  Word2Vec epoch 3: loss = 2.003
+  Word2Vec epoch 4: loss = 1.824
+  Word2Vec epoch 5: loss = 1.700
+Bilingual training chunks per language: 5520
+  Word2Vec epoch 1: loss = 2.683
+  Word2Vec epoch 2: loss = 2.335
+  Word2Vec epoch 3: loss = 2.147
+  Word2Vec epoch 4: loss = 1.983
+  Word2Vec epoch 5: loss = 1.870
+en_control epoch 1: train loss = 6.014, val loss = 5.327
+en_control epoch 2: train loss = 5.487, val loss = 5.109
+en_control epoch 3: train loss = 5.286, val loss = 4.981
+en_control epoch 4: train loss = 5.136, val loss = 4.891
+en_control epoch 5: train loss = 5.023, val loss = 4.836
+  Word2Vec epoch 1: loss = 2.640
+  Word2Vec epoch 2: loss = 2.262
+  Word2Vec epoch 3: loss = 2.085
+  Word2Vec epoch 4: loss = 1.959
+  Word2Vec epoch 5: loss = 1.872
+fr_control epoch 1: train loss = 5.772, val loss = 5.127
+fr_control epoch 2: train loss = 5.230, val loss = 4.881
+fr_control epoch 3: train loss = 4.991, val loss = 4.702
+fr_control epoch 4: train loss = 4.819, val loss = 4.596
+fr_control epoch 5: train loss = 4.701, val loss = 4.526
+bilingual epoch 1: train loss = 5.951, val loss = 5.241
+bilingual epoch 2: train loss = 5.401, val loss = 4.978
+bilingual epoch 3: train loss = 5.161, val loss = 4.812
+bilingual epoch 4: train loss = 4.981, val loss = 4.690
+bilingual epoch 5: train loss = 4.850, val loss = 4.606
+[Completed cell 46]
+Baseline and attention (English vocabulary)
+Bilingual experiment (joint English + French vocabulary)
+[Completed cell 49]
+[Completed cell 50]
+[Completed cell 52]
+[Completed cell 54]
+LSTM_onehot:
+the government of the the of to the " of the was for in the and with his of he is a as and " - the second , of in the was the was in the
+
+LSTM_word2vec:
+the government of the united of , was to the first the new - - - by of the end of the end of which from the . the song . in its second of the first
+
+GRU_onehot:
+the government of the song of the album to the first time at the first states at the new and to the album was one of the club , the book , " " , and the
+
+GRU_word2vec:
+the government of the song of the club the first first for on january 2020 , where they also worked the first for the album by the covid . the book was to the album by the
+
+GRU_word2vec_attention:
+the government of the united states navy . on december december , 1968 , he was credited by the union council of the royal society and the party . he became the american association , and the
+
+bilingual (en):
+the government of the american - , was was a member of which and the united film to the state , the state of their university of the song , she was as the time of the
+
+bilingual (fr):
+le gouvernement de la guerre de . lors dans le recensement de . population en 1975 sur les , au , en octobre . histoire est un au - de , en place en 1974 , le
+
+[Completed cell 56]
+Step                                       Time (s)
+---------------------------------------------------
+Load data                                       0.1
+Word2Vec (English)                              6.2
+Training LSTM_onehot                           38.7
+Training LSTM_word2vec                         23.7
+Training GRU_onehot                            38.2
+Training GRU_word2vec                          21.4
+Training GRU_word2vec_attention                26.6
+Word2Vec (English + French)                     6.1
+Word2Vec (en control)                           6.1
+Training en_control                            31.0
+Word2Vec (fr control)                           6.7
+Training fr_control                            29.1
+Training bilingual                             64.9
+[Completed cell 58]
+CURRENT RUN: FULL (Wikipedia)
+LSTM -> GRU / onehot: 162.54 -> 126.87 (-21.9%)
+LSTM -> GRU / word2vec: 124.42 -> 109.94 (-11.6%)
+LSTM / onehot -> Word2Vec: 162.54 -> 124.42 (-23.5%)
+GRU / onehot -> Word2Vec: 126.87 -> 109.94 (-13.3%)
+Attention enhancement: 109.94 -> 84.29 (-23.3%)
+en / control -> bilingual: 122.75 -> 132.84 (+8.2%)
+fr / control -> bilingual: 91.59 -> 78.62 (-14.2%)
+Lowest current English test perplexity: GRU_word2vec_attention (84.29)
+[Completed cell 60]
+Full-run artifacts and eight best checkpoints saved.
+[Completed cell 71]
+SAVED /Users/manu/Documents/Codex/2026-12-03/files-mentioned-by-the-user-materiales/outputs/remake_full/RNN_Language_Modeling_remake_full.ipynb

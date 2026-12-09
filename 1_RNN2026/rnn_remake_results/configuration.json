@@ -1,0 +1,24 @@
+{
+  "mode": "full",
+  "sampling": {
+    "seed": 42,
+    "articles_per_language": 600,
+    "max_article_tokens": 800
+  },
+  "revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+  "device": "cpu",
+  "python": "3.12.14",
+  "torch": "2.9.1",
+  "vocab_size": 4000,
+  "bilingual_vocab_size": 6000,
+  "sequence_length": 32,
+  "embedding_dim": 100,
+  "hidden_dim": 128,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "epochs": 5,
+  "word2vec_window": 2,
+  "word2vec_negatives": 5,
+  "word2vec_max_pairs": 200000,
+  "word2vec_epochs": 5
+}

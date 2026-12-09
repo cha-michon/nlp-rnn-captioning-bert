@@ -1,0 +1,15 @@
+{
+  "Load data": 0.05322437500581145,
+  "Word2Vec (English)": 6.201767921447754,
+  "Training LSTM_onehot": 38.74141788482666,
+  "Training LSTM_word2vec": 23.720622777938843,
+  "Training GRU_onehot": 38.18996524810791,
+  "Training GRU_word2vec": 21.43121099472046,
+  "Training GRU_word2vec_attention": 26.649221181869507,
+  "Word2Vec (English + French)": 6.116706609725952,
+  "Word2Vec (en control)": 6.133725166320801,
+  "Training en_control": 30.956572771072388,
+  "Word2Vec (fr control)": 6.722418308258057,
+  "Training fr_control": 29.065589904785156,
+  "Training bilingual": 64.8994071483612
+}
