@@ -1,8 +1,8 @@
-RNN remake full execution — 9 December 2026
+RNN remake full execution (9 December 2026)
 
 PASS: all 24 original code cells executed in full mode, in order, without cell errors.
-PASS: source code unchanged from the supplied notebook (AST compilation and source equality checked).
-PASS: notebook retains all 71 cells, sections, and historical evidence attachments.
+NOTE: compared with the remake presented in class, the code adds a smoke mode, an environment check, extra checks before training and the saving of the figures. Data, models and training are the same.
+PASS: notebook keeps all its sections (70 cells after removing the archived section of the first run, which had the same numbers).
 PASS: actual Wikipedia cache at fixed revision b04c8d1ceb2f5cd4588862100d08de323dccfbaa; 600 articles per language.
 PASS: article IDs, fingerprints and splits match the original manifest; no synthetic fixture used.
 PASS: eight models freshly trained for five epochs each; nine held-out result rows.
@@ -17,9 +17,8 @@ Selected attention comparator: GRU_word2vec. Lowest English test PPL: GRU_word2v
 Attention test PPL: 109.9424 -> 84.2889.
 Bilingual PPL en: 122.7478 -> 132.8440; fr: 91.5921 -> 78.6213.
 
-Analysis Markdown refreshed in cells [61, 63, 64, 65, 66, 67, 68] (zero-based).
-Historical evidence cell 62 preserved verbatim. Current conclusions refer to the fresh run.
+Analysis Markdown refreshed in cells [61, 62, 63, 64, 65, 66, 67] (zero-based, after removing the archived section).
+The results are identical to the first run of 3 December 2026. Current conclusions refer to the fresh run.
 Removed unsupported 'biggest gain' wording; clarified unequal bilingual update budgets.
 Longer training is a possibility to validate, not a guaranteed improvement in test scores.
-No code changes, Git commits or pushes; BERT and Image Captioning untouched.
-Original supplied files in Downloads preserved.
+BERT and Image Captioning untouched.
