@@ -1,10 +1,10 @@
-# RNN Remake: Full Wikipedia Run (9 December 2026)
+# RNN Language Model: Full Wikipedia Run (9 December 2026)
 
-Results of the full run of [`RNN_Language_Modeling_remake_full.ipynb`](../../1_RNN2026/RNN_Language_Modeling_remake_full.ipynb).
+Results of the full run of [`RNN_Language_Modeling_final.ipynb`](../../1_RNN2026/RNN_Language_Modeling_final.ipynb).
 
 - All 24 code cells ran in full mode, and the 8 models were trained for 5 epochs.
 - The scores are **identical to the first run of 3 December 2026**, kept in [`../rnn_results/`](../rnn_results/).
-- Compared with the remake presented in class, the code adds a smoke mode, extra checks and the saving of the figures. The analysis was updated with the measured values and training times.
+- Compared with the remake presented in class, the code adds extra checks and the saving of the figures. The analysis was updated with the measured values and training times.
 
 ## Content
 

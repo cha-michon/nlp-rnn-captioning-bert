@@ -25,3 +25,4 @@ gensim==4.4.0
 # --- 2_Img_Caption2026 (ResNet-50 encoder, BLEU score) ---
 torchvision==0.24.1
 nltk==3.9.2
+kagglehub

@@ -1,6 +1,6 @@
 # Artificial Intelligence Methods for Natural Language Processing: Assignments
 
-[Repository `notebooks-AI-NLP2026`](https://github.com/cha-michon/notebooks-AI-NLP2026), with projects as notebooks.
+[Repository `nlp-rnn-captioning-bert`](https://github.com/cha-michon/nlp-rnn-captioning-bert), with projects as notebooks.
 
 **Context:**
 Group assignments for INFO2049 AI Methods for NLP (ULiège, 2026).
@@ -12,9 +12,9 @@ Group assignments for INFO2049 AI Methods for NLP (ULiège, 2026).
 ## Folders Structure
 
 ```text
-notebooks-AI-NLP2026/
+nlp-rnn-captioning-bert/
 ├── 1_RNN2026/
-│   ├── RNN_Language_Modeling_remake_full.ipynb   RNN language model (final notebook)
+│   ├── RNN_Language_Modeling_final.ipynb   RNN language model (final notebook)
 │   ├── RNN_data_exploration.ipynb                exploration of the Wikipedia data
 │   ├── requirements-rnn.txt
 │   └── archive_RNN/                              older versions of RNN assignment

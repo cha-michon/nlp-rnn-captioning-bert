@@ -4,7 +4,7 @@
 
 Predict the next word of a text with an RNN, on 600 English and 600 French Wikipedia articles. We compare LSTM vs. GRU and 1-hot vs. Word2Vec input, then add causal attention and train a bilingual English + French model.
 
-- Final notebook: [`RNN_Language_Modeling_remake_full.ipynb`](RNN_Language_Modeling_remake_full.ipynb)
+- Final notebook: [`RNN_Language_Modeling_final.ipynb`](RNN_Language_Modeling_final.ipynb)
 - Data exploration: [`RNN_data_exploration.ipynb`](RNN_data_exploration.ipynb)
 - Scores and run outputs: [`results/rnn_remake_results/`](../results/rnn_remake_results/)
 

@@ -1,7 +1,7 @@
 RNN remake full execution (9 December 2026)
 
 PASS: all 24 original code cells executed in full mode, in order, without cell errors.
-NOTE: compared with the remake presented in class, the code adds a smoke mode, an environment check, extra checks before training and the saving of the figures. Data, models and training are the same.
+NOTE: compared with the remake presented in class, the code adds an environment check, extra checks before training and the saving of the figures. A test mode ("smoke") and the comparison with the article manifest were removed afterwards, without changing the results. Data, models and training are the same.
 PASS: notebook keeps all its sections (70 cells after removing the archived section of the first run, which had the same numbers).
 PASS: actual Wikipedia cache at fixed revision b04c8d1ceb2f5cd4588862100d08de323dccfbaa; 600 articles per language.
 PASS: article IDs, fingerprints and splits match the original manifest; no synthetic fixture used.
